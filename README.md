@@ -2,7 +2,7 @@
 
 ## 💻 Junior Data Engineer | Data Science Student
 
-Hi! I'm a Data Science student from Costa Rica, passionate about data engineering, databases, and building solutions that transform raw data into meaningful information.
+Hi! I'm Jafet Barquer. I'm a Data Science student from Costa Rica, passionate about data engineering, databases, and building solutions that transform raw data into meaningful information.
 
 My goal is to develop reliable data pipelines, design analytical databases, and work with modern data engineering technologies.
 
